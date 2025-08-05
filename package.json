@@ -1,0 +1,19 @@
+{
+  "name": "jflix-copy",
+  "version": "1.0.0",
+  "main": "generate-sitemap.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "sitemap": "node generate-sitemap.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.52.0",
+    "axios": "^1.10.0",
+    "socket.io": "^4.8.1"
+  }
+}
